@@ -11,10 +11,10 @@ Creating your MAINNET HarvestKey using the ProximaX WALLET
 ![](https://github.com/proximax-storage/community-onboarding/blob/master/images/onb2.jpg?raw=true)
 
 4. Once created, click on SHOW PRIVATE KEY (please secure this and DO NOT SHARE privateKeys):
-https://github.com/proximax-storage/community-onboarding/blob/master/images/onb3.jpg?raw=true
+![](https://github.com/proximax-storage/community-onboarding/blob/master/images/onb3.jpg?raw=true)
 
 5. Copy the PRIVATE KEY and keep in a safe preferably OFFLINE.  As a MAINNET user, you are responsible for the secure handling of your privateKeys.
-https://github.com/proximax-storage/community-onboarding/blob/master/images/onb4.jpg?raw=true
+![](https://github.com/proximax-storage/community-onboarding/blob/master/images/onb4.jpg?raw=true)
 
 ~~~
  
