@@ -23,7 +23,7 @@
 
 
 
-~~~
+
  
 Disclaimer:
 As a user of the ProximaX Sirius Blockchain MAINNET, you are solely responsible for the secure handling of your privateKeys.
