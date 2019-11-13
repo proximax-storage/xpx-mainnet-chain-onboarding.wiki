@@ -2,4 +2,4 @@ Creating your MAINNET HarvestKey using the ProximaX WALLET
 ---
 
 
-### proceed to MAINNET wallet URL here
+1. Proceed to the ProximaX MAINNET wallet URL here: [ProximaX MAINNET Wallet](https://wallet.xpxsirius.io/)
