@@ -17,11 +17,15 @@
 ![](https://github.com/proximax-storage/community-onboarding/blob/master/images/onb3.jpg?raw=true)
 ---
 
-### 5. Copy the PRIVATE KEY and keep in a safe preferably OFFLINE.  As a MAINNET user, you are responsible for the secure handling of your privateKeys.
+### 5. Copy the PRIVATE KEY and keep in a safe preferably OFFLINE.  
 ![](https://github.com/proximax-storage/community-onboarding/blob/master/images/onb4.jpg?raw=true)
+---
+
+
 
 ~~~
  
-
+Disclaimer:
+As a user of the ProximaX Sirius Blockchain MAINNET, you are solely responsible for the secure handling of your privateKeys.
 
 
